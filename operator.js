@@ -105,3 +105,86 @@ let k = 0.2;
 
 let m = j + k;
 console.log(m);
+
+
+// Some Important Things
+
+// 1. null is loosely equal to undefined only
+
+console.log(null == undefined); // true
+console.log(null === undefined); // false
+console.log(null == 0); //false
+
+// >, <, >=, <= (null --> number, undefined --> NaN)
+console.log(null == 0); // false
+console.log(null<=0); // true
+console.log(null > 0); // false
+console.log(null < 0); // false
+console.log(null>=undefined); //false
+console.log(undefined>= 0); //false
+
+console.log("Rohit" > "Aditya"); // true 82>77 there ascii value of R and A
+console.log("Rohit">"Rahul"); 
+console.log("Rohit">"aditya");
+
+console.log(10>="10");
+console.log(10>=true);
+// Ek koi type ko compare karna hai, agar usko muje compare karna hai dusre type se
+// Dono number se compare honge
+
+console.log(null>=""); // true
+console.log(null>0); //false
+
+// INTERESTING THING
+ console.log(NaN == NaN); // false
+
+
+ // Logical Opeators
+
+ // && , ||
+
+ console.log(true && true); // true
+ console.log(true && false); // false
+ console.log(false && false); // false
+ console.log(false && true); // false
+
+ console.log(true || true);
+ console.log(true || false);
+ console.log(false|| false);
+ console.log(false|| true);
+ 
+ let l = "ROhit"; // true as it is true then secend output is my answer
+ let n = "Mohit"; // true
+ let c = l&&b;
+ console.log(c);
+
+ // if first condition is false then it give me false as it retur me the value of false
+
+ let o = ""; 
+ let a9 = "Mohit"; // true
+ let b9 = o&&a9;
+ console.log(b9);
+
+ // && if first value is false then it will raturn first valure itself
+ // && if first value is true then it will return second value in output
+
+ // || or
+
+ // if first is trur the it will return first value itself
+ // if first value is false it will return second value
+
+ console.log(true || true);
+ console.log(true || false);
+ console.log(false|| false);
+ console.log(false|| true);
+
+ // !=
+ console.log(4!= 5); // true
+ console.log(5!=5); // false
+
+
+ // HOMEWORK
+ 
+ // AND: &, | or
+
+ console.log(2&3);
