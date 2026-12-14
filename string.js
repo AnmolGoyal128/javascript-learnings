@@ -103,3 +103,18 @@ console.log("Anmol" + 24 + 10); // it will return Anmol2410 because it will conc
 
 console.log(24 + 10 + "Anmol"); // it will return 34Anmol because it will first add the numbers 24 and 10 and then concatenate the result with the string "Anmol"
 
+console.log(str1.replace("An", "Bo"));
+console.log(str1.replaceAll("O", "a"));
+
+// trim() operation in javaScript
+
+const user = "  Rohit   "; // Contains Extra part
+console.log(user);
+console.log(user.trim()); // trim removes the space at beggining and end
+
+const names = "Rohit, Mohit, Rohan, Anjali, Suraj";
+
+console.log(names.split(",")); // Sprint and give me in array if comma is present
+
+console.log(names.split(" "));
+
