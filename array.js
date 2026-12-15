@@ -78,10 +78,27 @@ arr2.push(100);
 console.log(arrr) // They copy by reference so vallue will alsoo change in arrr
 
 const arr3 = [11, 22, 33, 44];
-// arr3 = [19, 64, 39, 64]; // Shows me error as it is writteen as constant
+// arr3 = [19, 64, 39, 64]; // Shows me error as it is writteen as constant we can't directly chnage the entire array but we can change the values inside the array
+arr3[0] = 99;
+
 
 console.log(arr3);
 
 // OBJECT (NON PREMITIVE) --> COPPY BY REFERENCE
 // PREMITIVE : COPY BY VALUE
+
+const arr4 = [11, 22, 33, 44];
+// slice --> It will not change the original array it will create a new array
+const arr5 = arr4.slice(1, 3);
+console.log(arr4);
+console.log(arr5);
+
+// trim original array and create a new array
+// splice --> It will change the original array and create a new array
+const arr6 = arr4.splice(1, 3);
+console.log(arr6);
+console.log(arr4);
+
+arr4.splice(1, 0, 99, 100); // It will add the values at index 1 and delete 0 elements
+console.log(arr4);
 
