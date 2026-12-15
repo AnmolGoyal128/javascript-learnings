@@ -102,3 +102,38 @@ console.log(arr4);
 arr4.splice(1, 0, 99, 100); // It will add the values at index 1 and delete 0 elements
 console.log(arr4);
 
+// Spred operator
+const arr7 = [1, 2, 3, 4, 5];
+
+const arr9 = [6, 7, 8, 9, 10];
+
+arr7.push(arr9);
+const arr11 = arr7.concat(arr9); // Returns a new array and does not change the original array
+const arr12 = arr7.concat(arr9, arr11);// Returns a new array and does not change the original array
+
+const arr13 = [arr7, arr9]; // Returns a new array and does not change the original array
+console.log(arr13);
+
+console.log(arr11);
+
+const arr10 = [...arr7, ...arr9]; // returns a array of individual elements of arr7 and arr9 and does not change the original array
+
+console.log(arr10);
+
+const arr8 = [...arr7];
+
+console.log(arr8);
+
+const names = ["Rohit", "Anmol", "Rohit", "Anmol", "Rohit", "Anmol"];
+console.log(names.toString());
+console.log(names.join(" "));
+
+// Simple Searching in array
+const arr14 = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+console.log(arr14.indexOf(5)); // Returns the index of the first occurrence of the specified value, or -1 if not found
+console.log(arr14.indexOf(10)); // Returns -1 as 10 is not present in the array
+
+console.log(names.indexOf("Anmol")); // Returns the index of the first occurrence of the specified value, or -1 if not found
+console.log(names.lastIndexOf("Anmol")); // Returns the index of the last occurrence of the specified value, or -1 if not found
+
+console.log(names.includes("Anmol")); // Returns true if the specified value is found in the array, otherwise false
