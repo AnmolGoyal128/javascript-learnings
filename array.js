@@ -137,3 +137,86 @@ console.log(names.indexOf("Anmol")); // Returns the index of the first occurrenc
 console.log(names.lastIndexOf("Anmol")); // Returns the index of the last occurrence of the specified value, or -1 if not found
 
 console.log(names.includes("Anmol")); // Returns true if the specified value is found in the array, otherwise false
+
+
+// Advance Array methods: Sorting, Flattening, and Deleting
+
+// Sorting
+
+const names1 = ["Aloce", "ROhit", "Mohit", "anmol"]
+names1.sort() // Sort in alphabatical oredr like dictioanary but also use ASCII table
+console.log(names1);
+// anmol is at last on the basis of there ASCII value
+
+// reverse
+names1.reverse();
+console.log(names1);
+
+// decending
+names1.sort();
+names1.reverse();
+
+console.log(names1);
+
+const a = [101, 90, 80, 32, 91];
+a.sort(); // It sort character by character on the basis of ASCII table
+// It see that array as ["101", "90", "80", "32", "91"]
+
+// It sort on the basis of ASCII table because an array can contain any data type
+
+console.log(a);
+
+const b = ["Rohit", true, 23, 78, 91, "Mohit", 10101];
+b.sort();
+console.log(b)
+
+// I wnat to sort actually sort
+
+const c = [10, 20, 30, 40, 50, 11, 22, 80, 79];
+
+c.sort((d, e) => d-e);
+
+console.log(c);
+
+// -ve : pehle d aayega fr e aayega
+// +ve : e aayega fr d aayega
+
+// Acesnding
+c.sort((d, e) => e-d);
+console.log(c);
+
+// Flattening the array
+
+const arr18 = [10, 30, 50, [90, 748, 98, [90,356, 78, 23], 99], 90];
+console.log(arr18);
+console.log(arr18[3]);
+console.log(arr18[3][1]);
+console.log(arr18[3][3][1]);
+
+const h = arr18.flat(); // It only flat array at only one level
+console.log(h);
+
+const j = arr18.flat(2); // It flat array at 2 levels
+console.log(j);
+
+const k = arr18.flat(Infinity); // It flat complete array at once
+console.log(k);
+
+// WHY ARRAY IS NOT ARRAY IN JAVASCRIPT
+
+//1 contain same data type
+let arr19 = [10, 30, "rohit", true];
+
+// 2 Contiguous memeory allocation
+// base_address + index * size of data --> 1000+2*4 = 1008
+
+// [10, "Rohit", 50, true]
+//1000   1008    1013    1021 --> Not COntiguous memory allocation
+// No formula is possible as base Address is same but size of data is alwaya different
+// if we modyfy the data all its address changes
+
+// It is arranged as object
+
+arr19.name = "Mohan"
+console.log(arr19["0"]); // IMPORTANT
+console.log(arr19);
