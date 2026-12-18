@@ -193,15 +193,25 @@ console.log(user7);
 console.log(user11);
 
 // KEY : String || Symbol
+
+// Symbol
+
+const sym = Symbol("id");
+
+
+
 const user12 = {
     name:"Rohan",
     age:20,
     0:100, // It is stord as "0":100,
-    2:"Mohan"
+    2:"Mohan", // It is also stored as "2":"Mohan"
+    [sym]:"Hello Ji"
 }
+
 
 console.log(user12[0]);
 console.log(user12[2]);
+console.log(user12[sym]);
 
 // How Internally Array Is created
 // Array is stored as Object
@@ -215,3 +225,4 @@ const arr14 = [10,11,22,33,44];
 //     4:44
 // }
 
+// HOW OBJECT IS STORED IN THE MEMORY 
